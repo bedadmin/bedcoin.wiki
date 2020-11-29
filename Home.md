@@ -43,8 +43,8 @@
 </td></tr>
 <tr>
 <td> dumpprivkey </td>
-<td> &lt;bitcoinaddress&gt; </td>
-<td> Reveals the private key corresponding to &lt;bitcoinaddress&gt; </td>
+<td> &lt;bedcoinaddress&gt; </td>
+<td> Reveals the private key corresponding to &lt;bedcoinaddress&gt; </td>
 <td> Y
 </td></tr>
 <tr>
@@ -61,14 +61,14 @@
 </td></tr>
 <tr>
 <td> getaccount </td>
-<td> &lt;bitcoinaddress&gt; </td>
+<td> &lt;bedcoinaddress&gt; </td>
 <td> Returns the account associated with the given address. </td>
 <td> N
 </td></tr>
 <tr>
 <td> getaccountaddress </td>
 <td> &lt;account&gt; </td>
-<td> Returns the current bitcoin address for receiving payments to this account. If &lt;account&gt; does not exist, it will be created along with an associated new address that will be returned. </td>
+<td> Returns the current bedcoin address for receiving payments to this account. If &lt;account&gt; does not exist, it will be created along with an associated new address that will be returned. </td>
 <td> N
 </td></tr>
 <tr>
@@ -145,7 +145,7 @@ If [account] is specified, returns the balance in the account. </td>
 <tr>
 <td> getgenerate </td>
 <td> </td>
-<td> Returns true or false whether bitcoind is currently generating hashes </td>
+<td> Returns true or false whether bedcoind is currently generating hashes </td>
 <td> N
 </td></tr>
 <tr>
@@ -187,7 +187,7 @@ If [account] is specified, returns the balance in the account. </td>
 <tr>
 <td> getnewaddress </td>
 <td> [account] </td>
-<td> Returns a new bitcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account]. </td>
+<td> Returns a new bedcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account]. </td>
 <td> N
 </td></tr>
 <tr>
@@ -199,7 +199,7 @@ If [account] is specified, returns the balance in the account. </td>
 <tr>
 <td> getrawchangeaddress </td>
 <td> [account]</td>
-<td>  Returns a new Bitcoin address, for receiving change. This is for use with raw transactions, NOT normal use. </td>
+<td>  Returns a new bedcoin address, for receiving change. This is for use with raw transactions, NOT normal use. </td>
 <td> N
 </td></tr>
 <tr>
@@ -222,8 +222,8 @@ If [account] is specified, returns the balance in the account. </td>
 </td></tr>
 <tr>
 <td> getreceivedbyaddress </td>
-<td> &lt;bitcoinaddress&gt; [minconf=1] </td>
-<td> Returns the amount received by &lt;bitcoinaddress&gt; in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. </td>
+<td> &lt;bedcoinaddress&gt; [minconf=1] </td>
+<td> Returns the amount received by &lt;bedcoinaddress&gt; in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. </td>
 <td> N
 </td></tr>
 <tr>
@@ -280,7 +280,7 @@ If [data] is specified, tries to solve the block and returns true if it was succ
 </td></tr>
 <tr>
 <td> importprivkey </td>
-<td> &lt;bitcoinprivkey&gt; [label] [rescan=true]</td>
+<td> &lt;bedcoinprivkey&gt; [label] [rescan=true]</td>
 <td> Adds a private key (as returned by dumpprivkey) to your wallet. This may take a while, as a [rescan](/wiki/How_to_import_private_keys#Import_Private_key.28s.29 "How to import private keys") is done, looking for existing transactions. **Optional [rescan] parameter added in 0.8.0.** Note: There's no need to import public key, as in [ECDSA](/wiki/Elliptic_Curve_Digital_Signature_Algorithm "Elliptic Curve Digital Signature Algorithm") (unlike RSA) this can be computed from private key. </td>
 <td> Y
 </td></tr>
@@ -329,7 +329,7 @@ If [data] is specified, tries to solve the block and returns true if it was succ
 *   "amount"&nbsp;: total amount received by the address
 *   "confirmations"&nbsp;: number of confirmations of the most recent transaction included
 
-To get a list of accounts on the system, execute bitcoind listreceivedbyaddress 0 true
+To get a list of accounts on the system, execute bedcoind listreceivedbyaddress 0 true
 
 </td>
 <td> N
@@ -337,7 +337,7 @@ To get a list of accounts on the system, execute bitcoind listreceivedbyaddress 
 <tr>
 <td> listsinceblock </td>
 <td> [blockhash] [target-confirmations] </td>
-<td> Get all transactions in blocks since block [blockhash], or all transactions if omitted. [target-confirmations] intentionally **does not** affect the list of returned transactions, but only affects the returned "lastblock" value.[[1]](https://github.com/bitcoin/bitcoin/pull/199#issuecomment-1514952) </td>
+<td> Get all transactions in blocks since block [blockhash], or all transactions if omitted. [target-confirmations] intentionally **does not** affect the list of returned transactions, but only affects the returned "lastblock" value.[[1]](https://github.com/bedcoin/bedcoin/pull/199#issuecomment-1514952) </td>
 <td> N
 </td></tr>
 <tr>
@@ -371,7 +371,7 @@ To get a list of accounts on the system, execute bitcoind listreceivedbyaddress 
 </td></tr>
 <tr>
 <td> sendfrom </td>
-<td> &lt;fromaccount&gt; &lt;tobitcoinaddress&gt; &lt;amount&gt; [minconf=1] [comment] [comment-to] </td>
+<td> &lt;fromaccount&gt; &lt;tobedcoinaddress&gt; &lt;amount&gt; [minconf=1] [comment] [comment-to] </td>
 <td> &lt;amount&gt; is a real and is rounded to 8 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using [minconf] confirmations. Returns the transaction ID if successful (not in JSON object). </td>
 <td> Y
 </td></tr>
@@ -389,13 +389,13 @@ To get a list of accounts on the system, execute bitcoind listreceivedbyaddress 
 </td></tr>
 <tr>
 <td> sendtoaddress </td>
-<td> &lt;bitcoinaddress&gt; &lt;amount&gt; [comment] [comment-to] </td>
+<td> &lt;bedcoinaddress&gt; &lt;amount&gt; [comment] [comment-to] </td>
 <td> &lt;amount&gt; is a real and is rounded to 8 decimal places. Returns the transaction ID &lt;txid&gt; if successful. </td>
 <td> Y
 </td></tr>
 <tr>
 <td> setaccount </td>
-<td> &lt;bitcoinaddress&gt; &lt;account&gt; </td>
+<td> &lt;bedcoinaddress&gt; &lt;account&gt; </td>
 <td> Sets the account associated with the given address. Assigning address that is already assigned to the same account will create a new address associated with that account. </td>
 <td> N
 </td></tr>
@@ -414,7 +414,7 @@ Generation is limited to [genproclimit] processors, -1 is unlimited. </td>
 </td></tr>
 <tr>
 <td> signmessage </td>
-<td> &lt;bitcoinaddress&gt; &lt;message&gt; </td>
+<td> &lt;bedcoinaddress&gt; &lt;message&gt; </td>
 <td> Sign a message with the private key of an address. </td>
 <td> Y
 </td></tr>
@@ -427,7 +427,7 @@ Generation is limited to [genproclimit] processors, -1 is unlimited. </td>
 <tr>
 <td> stop </td>
 <td> </td>
-<td> Stop bitcoin server. </td>
+<td> Stop bedcoin server. </td>
 <td> N
 </td></tr>
 <tr>
@@ -438,13 +438,13 @@ Generation is limited to [genproclimit] processors, -1 is unlimited. </td>
 </td></tr>
 <tr>
 <td> validateaddress </td>
-<td> &lt;bitcoinaddress&gt; </td>
-<td> Return information about &lt;bitcoinaddress&gt;. </td>
+<td> &lt;bedcoinaddress&gt; </td>
+<td> Return information about &lt;bedcoinaddress&gt;. </td>
 <td> N
 </td></tr>
 <tr>
 <td> verifymessage </td>
-<td> &lt;bitcoinaddress&gt; &lt;signature&gt; &lt;message&gt; </td>
+<td> &lt;bedcoinaddress&gt; &lt;signature&gt; &lt;message&gt; </td>
 <td> Verify a signed message. </td>
 <td> N
 </td></tr>
