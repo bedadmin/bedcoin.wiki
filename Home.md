@@ -14,7 +14,7 @@
 <tr>
 <td> `addnode` </td>
 <td> &lt;node&gt; &lt;add/remove/onetry&gt; </td>
-<td> **version 0.8** Attempts add or remove &lt;node&gt; from the addnode list or try a connection to &lt;node&gt; once. </td>
+<td>  Attempts add or remove &lt;node&gt; from the addnode list or try a connection to &lt;node&gt; once. </td>
 <td> N
 </td></tr>
 <tr>
@@ -32,13 +32,13 @@
 <tr>
 <td> `createrawtransaction` </td>
 <td> [{"txid":txid,"vout":n},...] {address:amount,...} </td>
-<td> **version 0.7** Creates a [raw transaction](/wiki/Raw_Transactions "Raw Transactions") spending given inputs. </td>
+<td>  Creates a [raw transaction](/wiki/Raw_Transactions "Raw Transactions") spending given inputs. </td>
 <td> N
 </td></tr>
 <tr>
 <td> `decoderawtransaction` </td>
 <td> &lt;hex string&gt; </td>
-<td> **version 0.7** Produces a human-readable JSON object for a [raw transaction](/wiki/Raw_Transactions "Raw Transactions"). </td>
+<td>  Produces a human-readable JSON object for a [raw transaction](/wiki/Raw_Transactions "Raw Transactions"). </td>
 <td> N
 </td></tr>
 <tr>
@@ -50,7 +50,7 @@
 <tr>
 <td> `dumpwallet` </td>
 <td> &lt;filename&gt; </td>
-<td> **version 0.13.0** Exports all wallet private keys to file </td>
+<td>  Exports all wallet private keys to file </td>
 <td> Y
 </td></tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td> `getaddednodeinfo` </td>
 <td> &lt;dns&gt; [node] </td>
-<td> **version 0.8** Returns information about the given added node, or all added nodes
+<td>  Returns information about the given added node, or all added nodes
 
 (note that onetry addnodes are not listed here)
 If dns is false, only a list of added nodes will be provided,
@@ -97,7 +97,7 @@ If [account] is specified, returns the balance in the account. </td>
 <tr>
 <td> `getbestblockhash` </td>
 <td> </td>
-<td> **version 0.9** Returns the hash of the best (tip) block in the longest block chain. </td>
+<td>  Returns the hash of the best (tip) block in the longest block chain. </td>
 <td> N
 </td></tr>
 <tr>
@@ -121,7 +121,7 @@ If [account] is specified, returns the balance in the account. </td>
 <tr>
 <td> `getblocknumber` </td>
 <td> </td>
-<td> **Deprecated**. **Removed in version 0.7**. Use getblockcount. </td>
+<td> **Deprecated**. Use getblockcount. </td>
 <td> N
 </td></tr>
 <tr>
@@ -193,31 +193,31 @@ If [account] is specified, returns the balance in the account. </td>
 <tr>
 <td> `getpeerinfo` </td>
 <td> </td>
-<td> **version 0.7** Returns data about each connected node. </td>
+<td>  Returns data about each connected node. </td>
 <td> N
 </td></tr>
 <tr>
 <td> `getrawchangeaddress` </td>
 <td> [account]</td>
-<td> **version 0.9** Returns a new Bitcoin address, for receiving change. This is for use with raw transactions, NOT normal use. </td>
+<td>  Returns a new Bitcoin address, for receiving change. This is for use with raw transactions, NOT normal use. </td>
 <td> N
 </td></tr>
 <tr>
 <td> `getrawmempool` </td>
 <td> </td>
-<td> **version 0.7** Returns all transaction ids in memory pool </td>
+<td>  Returns all transaction ids in memory pool </td>
 <td> N
 </td></tr>
 <tr>
 <td> `getrawtransaction` </td>
 <td> &lt;txid&gt; [verbose=0] </td>
-<td> **version 0.7** Returns [raw transaction](/wiki/Raw_Transactions "Raw Transactions") representation for given transaction id. </td>
+<td>  Returns [raw transaction](/wiki/Raw_Transactions "Raw Transactions") representation for given transaction id. </td>
 <td> N
 </td></tr>
 <tr>
 <td> `getreceivedbyaccount` </td>
 <td> [account] [minconf=1] </td>
-<td> Returns the total amount received by addresses with [account] in transactions with at least [minconf] confirmations. If [account] not provided return will include all transactions to all accounts. (version 0.3.24) </td>
+<td> Returns the total amount received by addresses with [account] in transactions with at least [minconf] confirmations. If [account] not provided return will include all transactions to all accounts. </td>
 <td> N
 </td></tr>
 <tr>
@@ -305,7 +305,7 @@ If [data] is specified, tries to solve the block and returns true if it was succ
 <tr>
 <td> `listaddressgroupings` </td>
 <td> </td>
-<td> **version 0.7** Returns all addresses in the wallet and info used for coincontrol. </td>
+<td>  Returns all addresses in the wallet and info used for coincontrol. </td>
 <td> N
 </td></tr>
 <tr>
@@ -350,18 +350,18 @@ To get a list of accounts on the system, execute bitcoind listreceivedbyaddress 
 <tr>
 <td> `listunspent` </td>
 <td> [minconf=1] [maxconf=999999] </td>
-<td> **version 0.7** Returns array of unspent transaction inputs in the wallet. </td>
+<td>  Returns array of unspent transaction inputs in the wallet. </td>
 <td> N
 </td></tr>
 <tr>
 <td> `listlockunspent` </td>
 <td> </td>
-<td> **version 0.8** Returns list of temporarily unspendable outputs
+<td>  Returns list of temporarily unspendable outputs
 </td></tr>
 <tr>
 <td> `lockunspent` </td>
 <td> &lt;unlock?&gt; [array-of-objects] </td>
-<td> **version 0.8** Updates list of temporarily unspendable outputs
+<td>  Updates list of temporarily unspendable outputs
 </td></tr>
 <tr>
 <td> `move` </td>
@@ -384,7 +384,7 @@ To get a list of accounts on the system, execute bitcoind listreceivedbyaddress 
 <tr>
 <td> `sendrawtransaction` </td>
 <td> &lt;hexstring&gt; </td>
-<td> **version 0.7** Submits [raw transaction](/wiki/Raw_Transactions "Raw Transactions") (serialized, hex-encoded) to local node and network. </td>
+<td>  Submits [raw transaction](/wiki/Raw_Transactions "Raw Transactions") (serialized, hex-encoded) to local node and network. </td>
 <td> N
 </td></tr>
 <tr>
@@ -421,7 +421,7 @@ Generation is limited to [genproclimit] processors, -1 is unlimited. </td>
 <tr>
 <td> `signrawtransaction` </td>
 <td> &lt;hexstring&gt; [{"txid":txid,"vout":n,"scriptPubKey":hex},...] [&lt;privatekey1&gt;,...] </td>
-<td> **version 0.7** Adds signatures to a [raw transaction](/wiki/Raw_Transactions "Raw Transactions") and returns the resulting raw transaction. </td>
+<td>  Adds signatures to a [raw transaction](/wiki/Raw_Transactions "Raw Transactions") and returns the resulting raw transaction. </td>
 <td> Y/N
 </td></tr>
 <tr>
