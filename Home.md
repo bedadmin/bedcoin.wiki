@@ -8,7 +8,7 @@
 <tr>
 <td> addmultisigaddress </td>
 <td> &lt;nrequired&gt; &lt;'["key","key"]'&gt; [account] </td>
-<td> Add a nrequired-to-sign multisignature address to the wallet. Each key is a bitcoin address or hex-encoded public key. If [account] is specified, assign address to [account]. Returns a string containing the address. </td>
+<td> Add a nrequired-to-sign multisignature address to the wallet. Each key is a bedcoin address or hex-encoded public key. If [account] is specified, assign address to [account]. Returns a string containing the address. </td>
 <td> N
 </td></tr>
 <tr>
