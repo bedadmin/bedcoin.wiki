@@ -3,7 +3,7 @@
 <th> Command </th>
 <th> Parameters </th>
 <th> Description </th>
-<th> Requires unlocked wallet? (v0.4.0+)
+<th> Requires unlocked wallet? 
 </th></tr>
 <tr>
 <td> addmultisigaddress </td>
